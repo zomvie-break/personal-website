@@ -10,13 +10,14 @@
 		<link rel="icon" type="image/x-icon" href="/demonicc_favicon.png">
 	</head>
 
-	<body class="bg-orange-800 h-vh h-screen flex flex-col items-center sm:text-4xl md:text-3xl lg:text-lg">
+	<body class="bg-orange-800 min-h-screen flex flex-col items-center sm:text-4xl md:text-3xl lg:text-lg">
 		{% include "navbar.html" %}
-		<section class="section flex justify-center mt-10 lg:w-1/2">
+		<section class="section mb-6 flex justify-center mt-10 lg:w-1/2">
 			<div class="container font-mono">
 				{% block content %}
 				{% endblock content %}
 			</div>
 		</section>
+		{% include "footer.html" %}
 	</body>
 </html>
