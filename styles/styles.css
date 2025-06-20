@@ -2,9 +2,16 @@
 
 div.markdown h1 {
 	font-weight: bold;
-	padding: 1em;
+	font-size: 25px;
+	padding: 10px;
 }
 
 div.markdown p {
 	padding: 9px 0;
+}
+
+div.markdown h2 {
+	font-weight: bold;
+	font-size: 20px;
+	padding: 10px;
 }
