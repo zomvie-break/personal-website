@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}
+	<title> {{section.title }} </title>
+{% endblock title %}
+
+{% block content %}
+<div>
+	<h1 class="font-extrabold text-6xl">
+		{{ section.title }}
+	</h1>
+</div>
+<div class="markdown">
+	{{ section.content | safe }}
+</div>
+<div class="flex flex-col w-72">
+{% for subsection in section.subsections %}
+	{% set tempsection = get_section(path=subsection) %}
+	<a class="hover:bg-orange-100" href={{ tempsection.permalink }}> {{ tempsection.title }} </a>
+	{% for page in tempsection.pages %}
+		<a class="px-4 hover:bg-orange-100" href={{ page.permalink }} >
+			{{ page.title| safe }}
+		</a>
+	{% endfor %}
+{% endfor %}
+</div>
+{% endblock content %}

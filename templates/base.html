@@ -1,0 +1,22 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		{% block title %}
+		<title>Victor :: aspiring polymath</title>
+		{% endblock title %}
+		<link href={{ get_url(path="styles/styles.css") }} rel="stylesheet">
+		<link rel="icon" type="image/x-icon" href="/demonicc_favicon.png">
+	</head>
+
+	<body class="bg-orange-800">
+		{% include "navbar.html" %}
+		<section class="section flex justify-center mt-10">
+			<div class="container font-mono">
+				{% block content %}
+				{% endblock content %}
+			</div>
+		</section>
+	</body>
+</html>

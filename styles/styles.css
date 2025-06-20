@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+div.markdown h1 {
+	font-weight: bold;
+	padding: 1em;
+}
+
+div.markdown p {
+	padding: 9px 0;
+}
