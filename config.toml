@@ -14,3 +14,7 @@ highlight_code = true
 
 [extra]
 # Put all your custom variables here
+footer_text = "Made with <3 using zola"
+[extra.footer_links]
+github = "https://github.com/zomvie-break"
+gitlab = "https://gitlab.com/victrr"
