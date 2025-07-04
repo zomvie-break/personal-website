@@ -6,10 +6,6 @@ div.markdown h1 {
 	padding: 10px;
 }
 
-div.markdown p {
-	padding: 9px 0;
-}
-
 div.markdown h2 {
 	font-weight: bold;
 	font-size: 20px;
@@ -22,6 +18,11 @@ div.markdown h3 {
 	padding: 10px;
 }
 
+div.markdown p {
+	padding: 9px 0;
+}
+
+
 div.markdown table {
 	border: 1px solid;
 	width: 100%;
@@ -30,4 +31,8 @@ div.markdown table {
 div.markdown tr, td, th{
 	border: 1px solid;
 	padding: 20px;
+}
+
+div.markdown code {
+	@apply bg-gray-700 my-10 w-20 rounded-xl;
 }
