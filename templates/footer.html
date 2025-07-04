@@ -1,5 +1,16 @@
-<footer class="footer mt-10 pt-4 pb-6 flex justify-center bg-red-900 w-full self-end">
-	<div class="">
-		hello, im the footer
-	</div>
-</footer>
+{% if config.extra.footer_text %}
+	<footer class="footer mt-10 pt-4 pb-6 flex flex-col justify-center items-center bg-gray-900 w-full self-end text-gray-100">
+		<div class="text-xs">
+			{{ config.extra.footer_text | markdown | safe }}
+		</div>
+		<div class="mt-10 flex flex-row gap-4 text-xs">
+			{% for key, value in config.extra.footer_links %}
+				<a href={{value}} target="_blank" class="hover:bg-blue-900">
+					{{ key }}
+				</a>
+			{% endfor %}
+		</div>
+	</footer>
+
+{% endif %}
+
