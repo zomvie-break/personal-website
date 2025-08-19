@@ -2,7 +2,7 @@
 +++
 title = "Introducción a los sistemas computacionales"
 description = ""
-date = "2025-06-13"
+date = "2025-07-30"
 +++
 # ¿Qué proyecto tienes en mente que pueda utilizar sistemas computacinales?
 
