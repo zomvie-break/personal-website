@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+/* all markdown */
+.markdown {
+	@apply text-justify;
+}
+
+/* markdown in learning */
 div.markdown h1 {
 	font-weight: bold;
 	font-size: 25px;
@@ -35,4 +41,13 @@ div.markdown tr, td, th{
 
 div.markdown code {
 	@apply bg-gray-700 my-10 w-20 rounded-xl;
+}
+
+/* for books section */
+ul.markdown p, ol {
+	padding: 10px 0px;
+}
+ul.markdown ol {
+	list-style-type: decimal;
+	list-style-position: inside;
 }
