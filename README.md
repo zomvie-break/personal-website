@@ -1,3 +1,7 @@
+# About
+
+This is my personal site repo currently accessible at [demoni.cc](https://demoni.cc/). 
+
 # Instructions
 
 ## development
