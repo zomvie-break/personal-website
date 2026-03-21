@@ -1,11 +1,12 @@
 +++
-title = "nodejs"
-description = "using node js to display all books written by novel prize laureate"
+title = "The Nobel Shelf"
+description = "The books written by the Nobel prize finnalists"
 date = 2025-08-20
 [extra]
 image = "/imgs/book.svg"
 +++
 
-# Want to read books written by smart people?
+# Want to read books written by "smart" people?
 
-Said no one ever. Here I will write updates about my farm.
+I have read a few books written by Nobel Prize winners. I tend to enjoy them. Nonetheless, finding them takes time. This website aims to facilitate finding these pieces.
+Currently being developed using django, htmx, docker, tailwindCSS, nginx, kubernetes, postgres, and the kitchen sink for good measure.
