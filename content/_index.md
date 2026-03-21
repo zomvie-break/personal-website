@@ -6,4 +6,4 @@ template = "index.html"
 
 # Welcome!
 
-Here I write about my learning journey, and projects.
+Here I write about my learning journey, projects, and ideas.
