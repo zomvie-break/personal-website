@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="markdown">
+	{{ section.content | safe }}
+
+	<div class="projects-container">
+		{% set map = section.pages %}
+		{% for page in  map %}
+			<div class="project-card">
+				<img src={{ page.extra.image }} alt="temp" class="projects-image">
+				<div>
+					<h2 class="projects-title">
+						{{ page.title }}
+					</h2>
+					{{ page.description }}
+				</div>
+			</div>
+		{% endfor %}
+	</div>
+</div>
+{% endblock content %}
+
+
+
