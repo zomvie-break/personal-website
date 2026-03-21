@@ -1,9 +1,10 @@
 +++
 title = "The Nobel Shelf"
-description = "The books written by the Nobel prize finnalists"
+description = "A curated collection of the world’s most celebrated literature: Winners and Finalists."
 date = 2025-08-20
 [extra]
 image = "/imgs/book.svg"
+status = "doing"
 +++
 
 # Want to read books written by "smart" people?
