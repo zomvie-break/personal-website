@@ -5,4 +5,4 @@ template = "projects.html"
 
 # Projects
 
-some list of projects here
+I am constantly building new things to satisfy my curiosity. Here are some of them.
