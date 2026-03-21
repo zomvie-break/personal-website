@@ -51,3 +51,20 @@ ul.markdown ol {
 	list-style-type: decimal;
 	list-style-position: inside;
 }
+
+/* for projects cards */
+div.projects-container {
+	@apply flex flex-col;
+}
+
+.project-card {
+	@apply bg-gray-800 p-10 my-5 rounded-xl;
+	@apply flex;
+}
+
+.projects-container h2.projects-title {
+	@apply font-black text-3xl p-0;
+}
+.projects-container .projects-image {
+	@apply w-24 h-24 mr-8;
+}
